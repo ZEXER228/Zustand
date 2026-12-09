@@ -1,0 +1,17 @@
+* { box-sizing: border-box; }
+body { margin: 0; font-family: Arial, sans-serif; background: #fff8f1; color: #30231d; }
+main { max-width: 960px; margin: auto; padding: 24px; }
+header { display: flex; align-items: center; gap: 16px; flex-wrap: wrap; padding-bottom: 20px; border-bottom: 1px solid #d8c5b6; }
+header > a { font-size: 24px; font-weight: 700; }
+nav { display: flex; gap: 12px; }
+a { color: #7a3e1d; text-decoration: none; }
+button, input, select { padding: 8px 10px; font: inherit; }
+button { cursor: pointer; border: 1px solid #7a3e1d; background: #fff; border-radius: 4px; }
+.badge { margin-left: auto; font-weight: 700; }
+.filters { display: flex; gap: 12px; margin: 16px 0; }
+.cards { display: grid; grid-template-columns: repeat(auto-fit, minmax(180px, 1fr)); gap: 12px; }
+article, section, form { background: #fff; border: 1px solid #e5d7ca; border-radius: 6px; padding: 16px; }
+article h3 { margin-top: 0; }
+.cart-row { display: grid; grid-template-columns: 1fr 70px 90px auto auto; gap: 8px; align-items: center; margin: 10px 0; }
+small { color: #766b64; }
+.success { color: #146c32; }.error { color: #b3261e; }
